@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pulok Rehan | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:#f4f4f4;
+      color:#333;
+      line-height:1.6;
+    }
+
+    :root{
+      --primary:#0073BA;
+      --accent:#e6aa12;
+      --bg:#f4f4f4;
+      --dark:#0f172a;
+      --white:#ffffff;
+    }
+
+    header{
+      background:linear-gradient(135deg,var(--primary),#005b92);
+      color:white;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:40px 20px;
+    }
+
+    .hero{
+      max-width:800px;
+    }
+
+    .hero h1{
+      font-size:4rem;
+      margin-bottom:10px;
+      font-weight:700;
+    }
+
+    .hero h2{
+      font-size:1.5rem;
+      color:#dbeafe;
+      font-weight:400;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:1rem;
+      margin-bottom:30px;
+      color:#f1f5f9;
+    }
+
+    .btn-group{
+      display:flex;
+      justify-content:center;
+      gap:15px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      text-decoration:none;
+      padding:12px 24px;
+      border-radius:10px;
+      font-weight:600;
+      transition:0.3s ease;
+    }
+
+    .btn-primary{
+      background:var(--accent);
+      color:black;
+    }
+
+    .btn-primary:hover{
+      transform:translateY(-3px);
+    }
+
+    .btn-outline{
+      border:2px solid white;
+      color:white;
+    }
+
+    .btn-outline:hover{
+      background:white;
+      color:var(--primary);
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    .section-title{
+      font-size:2.2rem;
+      color:var(--primary);
+      margin-bottom:40px;
+      position:relative;
+      display:inline-block;
+    }
+
+    .section-title::after{
+      content:'';
+      width:60%;
+      height:4px;
+      background:var(--accent);
+      position:absolute;
+      left:0;
+      bottom:-10px;
+      border-radius:10px;
+    }
+
+    .about{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      border-radius:20px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .skills{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+      gap:20px;
+    }
+
+    .skill{
+      background:white;
+      padding:20px;
+      border-radius:15px;
+      text-align:center;
+      font-weight:600;
+      box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    .timeline{
+      display:flex;
+      flex-direction:column;
+      gap:25px;
+    }
+
+    .timeline-item{
+      background:white;
+      padding:25px;
+      border-left:5px solid var(--primary);
+      border-radius:15px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    .timeline-item h3{
+      color:var(--primary);
+      margin-bottom:5px;
+    }
+
+    .project-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:25px;
+    }
+
+    .project-card{
+      background:white;
+      padding:25px;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .project-card:hover{
+      transform:translateY(-5px);
+    }
+
+    .project-card h3{
+      color:var(--primary);
+      margin-bottom:15px;
+    }
+
+    footer{
+      background:var(--dark);
+      color:white;
+      text-align:center;
+      padding:40px 20px;
+    }
+
+    footer a{
+      color:var(--accent);
+      text-decoration:none;
+    }
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:2.8rem;
+      }
+
+      .about{
+        grid-template-columns:1fr;
+      }
+
+      section{
+        padding:60px 7%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="hero">
+    <h1>Pulok Rehan</h1>
+    <h2>Full Stack Developer | Flutter & Spring Boot</h2>
+
+    <p>
+      Software Engineer with 2.5+ years of experience in building scalable
+      mobile and backend solutions using Flutter, Java Spring Boot and modern technologies.
+    </p>
+
+    <div class="btn-group">
+      <a href="mailto:pulok.rehann@gmail.com" class="btn btn-primary">Hire Me</a>
+      <a href="https://github.com/Pulok-Rehan" target="_blank" class="btn btn-outline">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <h2 class="section-title">About Me</h2>
+
+  <div class="about">
+    <div class="card">
+      <p>
+        I am a passionate Full Stack Developer from Bangladesh with strong
+        experience in Flutter mobile app development and Java Spring Boot backend systems.
+        I enjoy solving real-world problems, integrating APIs, and building scalable applications.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Quick Info</h3>
+      <br>
+      <p><strong>Location:</strong> Dhaka, Bangladesh</p>
+      <p><strong>Email:</strong> pulok.rehann@gmail.com</p>
+      <p><strong>Phone:</strong> +8801781737807</p>
+      <p><strong>Experience:</strong> 2.5+ Years</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Skills</h2>
+
+  <div class="skills">
+    <div class="skill">Flutter</div>
+    <div class="skill">Java</div>
+    <div class="skill">Spring Boot</div>
+    <div class="skill">MongoDB</div>
+    <div class="skill">REST API</div>
+    <div class="skill">Firebase</div>
+    <div class="skill">Docker</div>
+    <div class="skill">Git & GitHub</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Experience</h2>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <h3>Executive, Information & Technology</h3>
+      <p><strong>Brac EPL Stock Brokerage Limited</strong></p>
+      <p>January 2025 - Present</p>
+      <br>
+      <p>
+        Working on investor client portals, backend systems,
+        and scalable financial applications using Java Spring Boot and Flutter.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h3>Software Engineer</h3>
+      <p><strong>SQ Group</strong></p>
+      <p>August 2024 - Present</p>
+      <br>
+      <p>
+        Developed enterprise applications including Kinship,
+        a platform for employee engagement, surveys, leave management and communication.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h3>Assistant Software Engineer</h3>
+      <p><strong>Millennium Information Solution Limited</strong></p>
+      <p>January 2023 - August 2024</p>
+      <br>
+      <p>
+        Worked on internet banking systems and digital payment platforms including Binimoy integration.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Projects</h2>
+
+  <div class="project-grid">
+
+    <div class="project-card">
+      <h3>Binimoy - AIBL I-Banking</h3>
+      <p>
+        Developed full-stack features for Bangladesh Bank’s Binimoy digital payment platform,
+        enabling secure interbank transactions.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>Client Portal - App & Web</h3>
+      <p>
+        Built backend systems and features for investor client portals
+        and backoffice operations in the stock brokerage industry.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>Micro-Site Bill Payment System</h3>
+      <p>
+        Unified payment system allowing users to pay DESCO, WASA,
+        IVAC and university bills through a single platform.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>Kinship App</h3>
+      <p>
+        Flutter application for SQ Group employees with survey,
+        leave management, order management and communication modules.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <h2>Pulok Rehan</h2>
+  <br>
+
+  <p>
+    <a href="https://github.com/Pulok-Rehan" target="_blank">GitHub</a>
+    |
+    <a href="https://www.linkedin.com/in/pulok-rehan-b8b18a167/" target="_blank">LinkedIn</a>
+  </p>
+
+  <br>
+
+  <p>© 2026 Pulok Rehan. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
